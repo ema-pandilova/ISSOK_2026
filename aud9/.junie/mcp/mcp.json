@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/opt/homebrew/Cellar/php@8.3/8.3.37/bin/php",
+            "args": [
+                "/Users/emapandilova/PhpstormProjects/ISSOK_2026/aud9/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
