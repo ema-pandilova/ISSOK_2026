@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: aud10-pgvector
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_DB: aud10
+      POSTGRES_USER: aud10
+      POSTGRES_PASSWORD: secret
+    volumes:
+      - aud10-pgdata:/var/lib/postgresql/data
+
+volumes:
+  aud10-pgdata:

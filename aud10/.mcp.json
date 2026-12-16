@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "laravel-docs": {
+            "command": "php",
+            "args": ["artisan", "mcp:start", "docs"]
+        }
+    }
+}
